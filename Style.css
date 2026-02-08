@@ -1,0 +1,114 @@
+/* Reset & base styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #1d2671, #c33764);
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header img {
+    display: block;
+    margin: 0 auto 10px;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+/* Main container */
+main {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    max-width: 1000px;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Table head */
+thead {
+    background: linear-gradient(90deg, #141e30, #243b55);
+    color: #ffffff;
+}
+
+thead th {
+    padding: 15px;
+    font-size: 1rem;
+    text-transform: capitalize;
+}
+
+/* Table body */
+tbody td {
+    padding: 14px;
+    text-align: center;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #eee;
+}
+
+/* Time column */
+tbody td:first-child {
+    font-weight: 600;
+    background: #f5f7fa;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background: #f0f6ff;
+    transition: background 0.3s ease;
+}
+
+/* Special rows (optional highlight feel) */
+tbody tr td[colspan] {
+    font-weight: 500;
+    color: #1d2671;
+}
+
+/* Footer */
+footer {
+    background: #141e30;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    thead th,
+    tbody td {
+        padding: 10px;
+    }
+}
